@@ -1,0 +1,20 @@
+{
+  "name": "secure-chat",
+  "version": "1.0.0",
+  "description": "端对端加密实时聊天 - TG级别隐私",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "NODE_ENV=development node server/index.js",
+    "build": "cd client && npm run build"
+  },
+  "dependencies": {
+    "ws": "^8.18.0",
+    "express": "^4.19.2",
+    "helmet": "^8.0.0",
+    "cors": "^2.8.5",
+    "uuid": "^10.0.0",
+    "node-forge": "^1.3.1",
+    "better-sqlite3": "^11.5.0"
+  }
+}
